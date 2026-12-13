@@ -1,5 +1,22 @@
 # Software Project Management Information System (SPMIS)
 
+Requirements, data model and architecture documentation for a web-based software project management platform. This repository contains documentation only, there is no running application.
+
+![Markdown](https://img.shields.io/badge/Markdown-000000?logo=markdown&logoColor=white)
+![Mermaid](https://img.shields.io/badge/Mermaid-FF3670?logo=mermaid&logoColor=white)
+
+![Logical architecture diagram of SPMIS: client layer, API gateway, microservices, external services and data layer](docs/screenshots/logical-architecture.png)
+
+*Logical architecture (section 7.3).*
+
+## Diagrams
+
+The diagrams in this README are rendered from the Mermaid sources inside `doc/project-documentation.md` (sections 7.3 and 6.2). Section 7.4 also contains a deployment diagram, and section 8 contains ASCII sketches of the planned screens (these are text mockups, not screenshots of a working application).
+
+![Entity relationship diagram of SPMIS with the Projects, Sprints, Tasks, Users, Teams and Comments entities](docs/screenshots/er-diagram.png)
+
+*Entity relationship diagram (section 6.2).*
+
 ## Project Overview
 
 This repository contains the comprehensive project documentation for a Software Project Management Information System - a web-based platform designed to streamline and enhance project management processes for software development teams.
